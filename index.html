@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Ameen Kasim Fulari — Computer Science Engineering Student, Programmer and Technology Enthusiast.">
+
+    <meta name="theme-color" content="#03040c">
+
+    <title>AMEEN VERSE | Cinematic 3D Portfolio</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- THREE.JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+
+    <!-- MAIN JAVASCRIPT -->
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- 3D BACKGROUND -->
+    <canvas id="space"></canvas>
+
+    <!-- ATMOSPHERE -->
+    <div class="background-overlay"></div>
+    <div class="background-glow"></div>
+
+    <!-- NAVIGATION -->
+    <header>
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                AMEEN<span>.</span>
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <a href="#contact" class="nav-button">
+                Let's Talk ↗
+            </a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content reveal">
+
+                <span class="eyebrow">
+                    COMPUTER SCIENCE ENGINEERING STUDENT
+                </span>
+
+                <h1>
+                    Exploring<br>
+                    The Digital<br>
+                    <span>Universe.</span>
+                </h1>
+
+                <p>
+                    Hello, I'm Ameen Kasim Fulari.
+
+                    A Computer Science Engineering student exploring
+                    programming, Artificial Intelligence and modern
+                    technology.
+
+                    I enjoy transforming creative ideas into
+                    meaningful digital experiences through code.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn">
+                        Explore My Work ↗
+                    </a>
+
+                    <a href="#about" class="secondary-btn">
+                        Discover More ↓
+                    </a>
+
+                </div>
+
+                <div class="hero-status">
+
+                    <span class="status-dot"></span>
+
+                    Currently Learning C, Python & AI
+
+                </div>
+
+            </div>
+
+            <!-- PROFILE CARD -->
+            <div class="profile-area reveal">
+
+                <div class="profile-card tilt-card">
+
+                    <div class="profile-light"></div>
+
+                    <div class="profile-avatar">
+                        A
+                    </div>
+
+                    <span class="profile-label">
+                        DIGITAL EXPLORER
+                    </span>
+
+                    <h2>Ameen Fulari</h2>
+
+                    <p>
+                        Computer Science Engineering
+                    </p>
+
+                    <p>
+                        First Year B.Tech Student
+                    </p>
+
+                    <div class="profile-divider"></div>
+
+                    <span class="eyebrow">
+                        FUTURE AI / ML ENGINEER
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">GET TO KNOW ME</span>
+
+                <h2 class="section-title">
+                    About <span>Me.</span>
+                </h2>
+
+            </div>
+
+            <div class="about-grid reveal">
+
+                <div class="glass-panel">
+
+                    <h3>Who Am I?</h3>
+
+                    <p>
+                        I'm Ameen Kasim Fulari, a first-year
+                        Computer Science and Engineering student
+                        passionate about technology, programming
+                        and Artificial Intelligence.
+
+                        I'm currently strengthening my programming
+                        foundations with C and Python while exploring
+                        the world of AI and Machine Learning.
+
+                        My goal is to develop practical skills,
+                        build meaningful projects and grow as
+                        a technology professional.
+                    </p>
+
+                </div>
+
+                <div class="glass-panel">
+
+                    <h3>My Interests</h3>
+
+                    <ul class="interest-list">
+
+                        <li>Artificial Intelligence & Machine Learning</li>
+
+                        <li>C & Python Programming</li>
+
+                        <li>Software Development</li>
+
+                        <li>Web Development & 3D Experiences</li>
+
+                        <li>Problem Solving</li>
+
+                        <li>Emerging Technologies</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+        <section id="skills">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">MY TECHNICAL JOURNEY</span>
+
+                <h2 class="section-title">
+                    My <span>Skills.</span>
+                </h2>
+
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card tilt-card reveal">
+
+                    <span class="skill-number">01</span>
+
+                    <h3>C Programming</h3>
+
+                    <p>
+                        Learning programming fundamentals,
+                        conditions, loops, arrays and functions.
+                    </p>
+
+                </div>
+
+                <div class="skill-card tilt-card reveal">
+
+                    <span class="skill-number">02</span>
+
+                    <h3>Python</h3>
+
+                    <p>
+                        Exploring Python syntax, variables,
+                        data types, modules and programming concepts.
+                    </p>
+
+                </div>
+
+                <div class="skill-card tilt-card reveal">
+
+                    <span class="skill-number">03</span>
+
+                    <h3>HTML & CSS</h3>
+
+                    <p>
+                        Building web pages and exploring
+                        modern website design.
+                    </p>
+
+                </div>
+
+                <div class="skill-card tilt-card reveal">
+
+                    <span class="skill-number">04</span>
+
+                    <h3>Artificial Intelligence</h3>
+
+                    <p>
+                        Exploring Artificial Intelligence,
+                        Machine Learning and intelligent systems.
+                    </p>
+
+                </div>
+
+                <div class="skill-card tilt-card reveal">
+
+                    <span class="skill-number">05</span>
+
+                    <h3>Problem Solving</h3>
+
+                    <p>
+                        Developing logical thinking,
+                        analytical skills and programming knowledge.
+                    </p>
+
+                </div>
+
+                <div class="skill-card tilt-card reveal">
+
+                    <span class="skill-number">06</span>
+
+                    <h3>Computer Fundamentals</h3>
+
+                    <p>
+                        Understanding computer systems,
+                        hardware and software concepts.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">WHAT I'M BUILDING</span>
+
+                <h2 class="section-title">
+                    My <span>Projects.</span>
+                </h2>
+
+            </div>
+
+            <div class="projects-grid">
+
+                <div class="project-card tilt-card reveal">
+
+                    <div class="project-top">
+
+                        <span class="project-tag">01 / WEB DEVELOPMENT</span>
+
+                        <span class="project-icon">↗</span>
+
+                    </div>
+
+                    <h3>AMEEN VERSE</h3>
+
+                    <p>
+                        An interactive personal portfolio featuring
+                        Three.js, animated 3D objects, cinematic
+                        backgrounds, glassmorphism and scrolling effects.
+                    </p>
+
+                    <div class="project-tech">
+                        HTML · CSS · JAVASCRIPT · THREE.JS
+                    </div>
+
+                </div>
+
+                <div class="project-card tilt-card reveal">
+
+                    <div class="project-top">
+
+                        <span class="project-tag">02 / IN DEVELOPMENT</span>
+
+                        <span class="project-icon">✦</span>
+
+                    </div>
+
+                    <h3>Coming Soon</h3>
+
+                    <p>
+                        Exploring new ideas and developing
+                        practical programming projects.
+                    </p>
+
+                    <div class="project-tech">
+                        FUTURE PROJECT
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">HAVE AN IDEA?</span>
+
+                <h2 class="section-title">
+                    Let's <span>Connect.</span>
+                </h2>
+
+            </div>
+
+            <p class="reveal">
+                Interested in technology, programming and innovation?
+
+                Let's connect and explore new possibilities.
+            </p>
+
+            <div class="contact-buttons reveal">
+
+                <!-- REPLACE WITH YOUR EMAIL -->
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kasimimamfulari@gmail.com"
+                 target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn">
+                    Email Me ↗
+                </a>
+
+                <!-- REPLACE WITH YOUR LINKEDIN PROFILE -->
+                <a href="https://www.linkedin.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="secondary-btn">
+                    LinkedIn ↗
+                </a>
+
+                <!-- REPLACE WITH YOUR GITHUB PROFILE -->
+                <a href="https://github.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="secondary-btn">
+                    GitHub ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <h3>AMEEN<span>.</span></h3>
+
+            <p>
+                Designed with creativity, curiosity and technology.
+            </p>
+
+            <p class="copyright">
+                © 2026 Ameen Kasim Fulari. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
